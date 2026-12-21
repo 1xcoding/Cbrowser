@@ -1,0 +1,14 @@
+C:\Users\bogdan\cbrowser\installer\target\release\build\thiserror/10202548557b1bd8\out\thiserror-10202548557b1bd8.d: C:\Users\bogdan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\lib.rs C:\Users\bogdan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\aserror.rs C:\Users\bogdan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\display.rs C:\Users\bogdan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\var.rs C:\Users\bogdan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\private.rs C:\Users\bogdan\cbrowser\installer\target\release\build\thiserror/b06e9e49ea50e3af\out/private.rs
+
+C:\Users\bogdan\cbrowser\installer\target\release\build\thiserror/10202548557b1bd8\out\libthiserror-10202548557b1bd8.rlib: C:\Users\bogdan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\lib.rs C:\Users\bogdan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\aserror.rs C:\Users\bogdan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\display.rs C:\Users\bogdan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\var.rs C:\Users\bogdan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\private.rs C:\Users\bogdan\cbrowser\installer\target\release\build\thiserror/b06e9e49ea50e3af\out/private.rs
+
+C:\Users\bogdan\cbrowser\installer\target\release\build\thiserror/10202548557b1bd8\out\libthiserror-10202548557b1bd8.rmeta: C:\Users\bogdan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\lib.rs C:\Users\bogdan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\aserror.rs C:\Users\bogdan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\display.rs C:\Users\bogdan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\var.rs C:\Users\bogdan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\private.rs C:\Users\bogdan\cbrowser\installer\target\release\build\thiserror/b06e9e49ea50e3af\out/private.rs
+
+C:\Users\bogdan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\lib.rs:
+C:\Users\bogdan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\aserror.rs:
+C:\Users\bogdan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\display.rs:
+C:\Users\bogdan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\var.rs:
+C:\Users\bogdan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\private.rs:
+C:\Users\bogdan\cbrowser\installer\target\release\build\thiserror/b06e9e49ea50e3af\out/private.rs:
+
+# env-dep:OUT_DIR=C:\\Users\\bogdan\\cbrowser\\installer\\target\\release\\build\\thiserror/b06e9e49ea50e3af\\out

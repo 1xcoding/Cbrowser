@@ -1,0 +1,11 @@
+C:\Users\bogdan\cbrowser\installer\target\release\build\naga-types/46f75a19fde9db11\out\naga_types-46f75a19fde9db11.d: C:\Users\bogdan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\naga-types-30.0.2\src\lib.rs C:\Users\bogdan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\naga-types-30.0.2\src\glsl.rs C:\Users\bogdan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\naga-types-30.0.2\src\hlsl.rs C:\Users\bogdan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\naga-types-30.0.2\src\msl.rs C:\Users\bogdan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\naga-types-30.0.2\src\spv.rs
+
+C:\Users\bogdan\cbrowser\installer\target\release\build\naga-types/46f75a19fde9db11\out\libnaga_types-46f75a19fde9db11.rlib: C:\Users\bogdan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\naga-types-30.0.2\src\lib.rs C:\Users\bogdan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\naga-types-30.0.2\src\glsl.rs C:\Users\bogdan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\naga-types-30.0.2\src\hlsl.rs C:\Users\bogdan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\naga-types-30.0.2\src\msl.rs C:\Users\bogdan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\naga-types-30.0.2\src\spv.rs
+
+C:\Users\bogdan\cbrowser\installer\target\release\build\naga-types/46f75a19fde9db11\out\libnaga_types-46f75a19fde9db11.rmeta: C:\Users\bogdan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\naga-types-30.0.2\src\lib.rs C:\Users\bogdan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\naga-types-30.0.2\src\glsl.rs C:\Users\bogdan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\naga-types-30.0.2\src\hlsl.rs C:\Users\bogdan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\naga-types-30.0.2\src\msl.rs C:\Users\bogdan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\naga-types-30.0.2\src\spv.rs
+
+C:\Users\bogdan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\naga-types-30.0.2\src\lib.rs:
+C:\Users\bogdan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\naga-types-30.0.2\src\glsl.rs:
+C:\Users\bogdan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\naga-types-30.0.2\src\hlsl.rs:
+C:\Users\bogdan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\naga-types-30.0.2\src\msl.rs:
+C:\Users\bogdan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\naga-types-30.0.2\src\spv.rs:

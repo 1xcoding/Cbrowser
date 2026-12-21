@@ -1,0 +1,12 @@
+C:\Users\bogdan\cbrowser\installer\target\release\build\unicode-general-category/de9273b88bddc68e\out\unicode_general_category-de9273b88bddc68e.d: C:\Users\bogdan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\unicode-general-category-1.1.0\src\lib.rs C:\Users\bogdan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\unicode-general-category-1.1.0\src\category.rs C:\Users\bogdan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\unicode-general-category-1.1.0\src\tables.rs C:\Users\bogdan\cbrowser\installer\target\release\build\unicode-general-category/dc1aad9e65d3adbb\out/category.rs
+
+C:\Users\bogdan\cbrowser\installer\target\release\build\unicode-general-category/de9273b88bddc68e\out\libunicode_general_category-de9273b88bddc68e.rlib: C:\Users\bogdan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\unicode-general-category-1.1.0\src\lib.rs C:\Users\bogdan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\unicode-general-category-1.1.0\src\category.rs C:\Users\bogdan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\unicode-general-category-1.1.0\src\tables.rs C:\Users\bogdan\cbrowser\installer\target\release\build\unicode-general-category/dc1aad9e65d3adbb\out/category.rs
+
+C:\Users\bogdan\cbrowser\installer\target\release\build\unicode-general-category/de9273b88bddc68e\out\libunicode_general_category-de9273b88bddc68e.rmeta: C:\Users\bogdan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\unicode-general-category-1.1.0\src\lib.rs C:\Users\bogdan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\unicode-general-category-1.1.0\src\category.rs C:\Users\bogdan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\unicode-general-category-1.1.0\src\tables.rs C:\Users\bogdan\cbrowser\installer\target\release\build\unicode-general-category/dc1aad9e65d3adbb\out/category.rs
+
+C:\Users\bogdan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\unicode-general-category-1.1.0\src\lib.rs:
+C:\Users\bogdan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\unicode-general-category-1.1.0\src\category.rs:
+C:\Users\bogdan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\unicode-general-category-1.1.0\src\tables.rs:
+C:\Users\bogdan\cbrowser\installer\target\release\build\unicode-general-category/dc1aad9e65d3adbb\out/category.rs:
+
+# env-dep:OUT_DIR=C:\\Users\\bogdan\\cbrowser\\installer\\target\\release\\build\\unicode-general-category/dc1aad9e65d3adbb\\out

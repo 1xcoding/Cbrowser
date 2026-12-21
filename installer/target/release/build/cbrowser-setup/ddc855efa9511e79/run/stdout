@@ -1,0 +1,3 @@
+cargo:rerun-if-changed=C:\Users\bogdan\cbrowser\target\release\cbrowser.exe
+cargo:rerun-if-changed=C:\Users\bogdan\cbrowser\Cargo.toml
+cargo:rustc-env=CBROWSER_VERSION=0.1.0

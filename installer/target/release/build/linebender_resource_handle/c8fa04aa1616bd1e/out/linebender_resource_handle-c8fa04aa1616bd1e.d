@@ -1,0 +1,9 @@
+C:\Users\bogdan\cbrowser\installer\target\release\build\linebender_resource_handle/c8fa04aa1616bd1e\out\linebender_resource_handle-c8fa04aa1616bd1e.d: C:\Users\bogdan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\linebender_resource_handle-0.1.1\src\lib.rs C:\Users\bogdan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\linebender_resource_handle-0.1.1\src\blob.rs C:\Users\bogdan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\linebender_resource_handle-0.1.1\src\font.rs
+
+C:\Users\bogdan\cbrowser\installer\target\release\build\linebender_resource_handle/c8fa04aa1616bd1e\out\liblinebender_resource_handle-c8fa04aa1616bd1e.rlib: C:\Users\bogdan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\linebender_resource_handle-0.1.1\src\lib.rs C:\Users\bogdan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\linebender_resource_handle-0.1.1\src\blob.rs C:\Users\bogdan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\linebender_resource_handle-0.1.1\src\font.rs
+
+C:\Users\bogdan\cbrowser\installer\target\release\build\linebender_resource_handle/c8fa04aa1616bd1e\out\liblinebender_resource_handle-c8fa04aa1616bd1e.rmeta: C:\Users\bogdan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\linebender_resource_handle-0.1.1\src\lib.rs C:\Users\bogdan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\linebender_resource_handle-0.1.1\src\blob.rs C:\Users\bogdan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\linebender_resource_handle-0.1.1\src\font.rs
+
+C:\Users\bogdan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\linebender_resource_handle-0.1.1\src\lib.rs:
+C:\Users\bogdan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\linebender_resource_handle-0.1.1\src\blob.rs:
+C:\Users\bogdan\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\linebender_resource_handle-0.1.1\src\font.rs:
